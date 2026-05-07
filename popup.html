@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zhihu Cleaner</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>Zhihu Cleaner</h1>
+
+      <label class="toggle">
+        <input id="hide-low-signal" type="checkbox" />
+        <span>空泛话题</span>
+      </label>
+      <label class="toggle">
+        <input id="hide-flamebait" type="checkbox" />
+        <span>引战问题</span>
+      </label>
+      <label class="toggle">
+        <input id="hide-political" type="checkbox" />
+        <span>政治相关</span>
+      </label>
+
+      <section class="strength">
+        <p>屏蔽强度</p>
+        <label class="radio"><input type="radio" name="strength" value="low" /> 低强度</label>
+        <label class="radio"><input type="radio" name="strength" value="medium" /> 中强度</label>
+        <label class="radio"><input type="radio" name="strength" value="high" /> 高强度</label>
+      </section>
+
+      <button id="open-options" type="button">编辑词库配置</button>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

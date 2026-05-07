@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zhihu Cleaner 词库配置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <h1>Zhihu Cleaner</h1>
+        <p>这里只显示你自己的自定义词条。默认词库保留在代码中，不显示在页面里。</p>
+      </section>
+
+      <section class="card">
+        <h2>自定义词条</h2>
+        <p class="hint">点击“添加一行”新增词条，输入关键词后选择类别和权重，再保存。</p>
+        <div id="keyword-groups" class="group-list"></div>
+      </section>
+
+      <div class="actions top-actions">
+        <button id="add-row" type="button">添加一行</button>
+      </div>
+
+      <div class="actions">
+        <button id="reset" type="button">恢复空白</button>
+        <button id="save" type="button">保存</button>
+      </div>
+
+      <p id="message" class="message"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

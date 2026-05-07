@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Zhihu Cleaner",
+  "version": "0.1.0",
+  "description": "一个用于知乎首页的信息流清理插件，帮助你隐藏空泛话题、引战问题、政治相关内容和广告卡片。",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.zhihu.com/*"],
+  "action": {
+    "default_title": "Zhihu Cleaner",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["*://*.zhihu.com/*"],
+      "js": ["filter-data.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
