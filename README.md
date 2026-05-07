@@ -27,15 +27,15 @@
 
 ### 插件弹窗
 
-![插件弹窗](./screenshot/1.png)
+![插件弹窗](./screenshot/3.png)
 
-### 词库配置页
+### 部分过滤词示例
 
 ![词库配置页](./screenshot/2.png)
 
-### 首页过滤效果
+### 过滤效果示例
 
-![首页过滤效果](./screenshot/3.png)
+![首页过滤效果](./screenshot/1.png)
 
 ## 下载项目
 
